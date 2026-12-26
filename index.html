@@ -4,306 +4,147 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Baraka Were | Software Developer</title>
-<meta name="description" content="Baraka Were, software developer from Tanzania. Builds web apps, databases and AI security tools. Studying at BYU-Idaho. View my CV and projects.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Baraka Were, software developer from Tanzania. Websites, databases and AI security tools. Open to remote internships and junior roles.">
+<meta property="og:title" content="Baraka Were | Software Developer">
+<meta property="og:description" content="Open to remote internships and junior developer roles.">
+<meta property="og:image" content="https://barakawere.github.io/photo.jpg">
+<meta property="og:url" content="https://barakawere.github.io/">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F3F7F8;--ink:#0F2A3D;--muted:#4A6272;--line:#C9D6DC;--accent:#0B6E78;--sun:#E5A800;--panel:#0F2A3D;--panel-ink:#DCE8ED;--card:#fff;
---display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;--body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
-@media (prefers-color-scheme:dark){:root{--bg:#0C1A24;--ink:#E6EEF2;--muted:#93A9B6;--line:#243845;--accent:#4FC1CC;--panel:#07121A;--card:#112430}}
+:root{--bg:#F3F7F8;--ink:#0F2A3D;--muted:#4A6272;--line:#C9D6DC;--accent:#0B6E78;--sun:#E5A800}
+@media (prefers-color-scheme:dark){:root{--bg:#0C1A24;--ink:#E6EEF2;--muted:#93A9B6;--line:#243845;--accent:#4FC1CC}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Public Sans",system-ui,sans-serif}
 a{color:var(--accent);text-underline-offset:3px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.wrap{max-width:64rem;margin:0 auto;padding:0 1.25rem}
-header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:.8rem;padding-bottom:.8rem}
-.brand{font:800 1.1rem var(--display);color:var(--ink);text-decoration:none}
-nav{display:flex;gap:1.1rem;flex-wrap:wrap}
-nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}
-nav a:hover{color:var(--ink)}
-.hero{padding:3rem 0 3.5rem;border-bottom:1px solid var(--line)}
-.hero-grid{display:grid;gap:2.5rem;align-items:center}
-.portrait{position:relative;width:min(17rem,70vw);aspect-ratio:4/5;justify-self:start}
-.portrait::before{content:"";position:absolute;inset:.9rem -.9rem -.9rem .9rem;background:var(--sun);border-radius:14px}
-.portrait img,.portrait .ph{position:relative;width:100%;height:100%;object-fit:cover;border-radius:14px;background:var(--panel);display:grid;place-items:center;color:var(--panel-ink);font:800 4rem var(--display)}
-.avail{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;font-size:.95rem;margin-bottom:1rem}
-.avail i{width:.6rem;height:.6rem;border-radius:50%;background:#2DBE60;box-shadow:0 0 0 4px #2DBE6030}
-h1{font:800 clamp(2.7rem,9vw,5.2rem)/.98 var(--display);letter-spacing:-.035em;margin:0 0 1rem}
-.role{font:700 clamp(1.15rem,3vw,1.5rem)/1.3 var(--display);margin:0 0 1rem}
-.lead{max-width:35rem;color:var(--muted);margin:0 0 1.6rem;font-size:1.15rem}
-.btns{display:flex;gap:.75rem;flex-wrap:wrap}
-.btn{display:inline-block;padding:.75rem 1.2rem;border-radius:6px;font:600 1rem var(--body);text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer}
-.btn.primary{background:var(--ink);color:var(--bg)}
-.btn.sun{background:var(--sun);border-color:var(--sun);color:#10222f}
-.btn:hover{border-color:var(--accent)}
-section{padding:3.2rem 0;border-top:1px solid var(--line)}
-h2{font:800 1.9rem/1.1 var(--display);letter-spacing:-.02em;margin:0 0 1.5rem}
-.about{display:grid;gap:1.5rem}
-.about p{margin:0 0 1rem;max-width:41rem}
-.about .big{font:700 1.45rem/1.35 var(--display);max-width:38rem}
-.bring{display:grid;gap:1rem}
-.bring div{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--sun);border-radius:6px;padding:1.1rem 1.2rem}
-.bring h3{font:700 1.1rem var(--display);margin:0 0 .3rem}
-.bring p{margin:0;color:var(--muted)}
-.console{background:var(--panel);color:var(--panel-ink);border-radius:10px;overflow:hidden;font:.9rem/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.console-bar{display:flex;justify-content:space-between;padding:.6rem 1rem;border-bottom:1px solid #ffffff22;font-family:var(--body);font-size:.8rem;color:#9fb6c2}
-.console-body{padding:1rem 1.1rem 1.2rem}
-.you{color:var(--sun)}
-.console ul{list-style:none;margin:.6rem 0 0;padding:0}
-.console li{padding:.3rem 0;border-top:1px dashed #ffffff1f;opacity:0;animation:in .5s forwards}
-.console li:nth-child(1){animation-delay:.3s}.console li:nth-child(2){animation-delay:.9s}.console li:nth-child(3){animation-delay:1.5s}.console li:nth-child(4){animation-delay:2.1s}.console li:nth-child(5){animation-delay:2.7s}
-.console li b{color:#7fe0e8;font-weight:500}
-@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
-.feat-grid{display:grid;gap:1.5rem}
-.feat p{margin:0 0 1rem;max-width:34rem}
-.skills{display:grid;gap:1.25rem}
-.skills h3{font:700 1rem var(--display);margin:0 0 .3rem}
-.skills p{margin:0;color:var(--muted)}
-.projects{list-style:none;margin:0;padding:0}
-.projects li{display:grid;gap:.25rem;padding:1.1rem 0;border-top:1px solid var(--line)}
-.projects li:last-child{border-bottom:1px solid var(--line)}
-.projects h3{font:700 1.2rem var(--display);margin:0}
-.projects p{margin:0;max-width:40rem}
-.projects .stack{color:var(--muted);font-size:.92rem}
-.cv-head{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem}
-.cv-head h2{margin:0}
-.cv{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1.6rem 1.4rem}
-.cv h3{font:800 1.9rem var(--display);margin:0}
-.cv .sub{color:var(--muted);margin:.2rem 0 1rem}
-.cv h4{font:700 1rem var(--display);margin:1.4rem 0 .4rem;padding-bottom:.3rem;border-bottom:2px solid var(--sun);display:inline-block}
+h1,h2,h3,.brand{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15}
+.wrap{max-width:52rem;margin:0 auto;padding:0 1.25rem}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;padding-top:.7rem;padding-bottom:.7rem}
+.brand{font-weight:800;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:1rem}
+nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+section{padding:2.75rem 0;border-bottom:1px solid var(--line);scroll-margin-top:6rem}
+h1{font-size:clamp(2.7rem,11vw,4.8rem);margin:.2rem 0 .6rem;letter-spacing:-.03em}
+h2{font-size:1.8rem;margin:0 0 1.25rem}
+h3{font-size:1.15rem;margin:1.4rem 0 .2rem}
+.photo{width:9rem;height:11rem;object-fit:cover;object-position:top;border-radius:12px;box-shadow:.7rem .7rem 0 var(--sun);margin-bottom:1.5rem}
+.lead{font-size:1.2rem;max-width:36rem}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{padding:.7rem 1.1rem;border:2px solid var(--ink);border-radius:6px;background:none;color:var(--ink);font:600 1rem "Public Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn.main{background:var(--sun);border-color:var(--sun);color:#10222f}
+.muted{color:var(--muted);margin:.2rem 0}
+ul{padding-left:1.2rem}
+li{margin:.3rem 0}
+.cv h4{margin:1.4rem 0 .3rem;border-bottom:2px solid var(--sun);font-size:1rem}
 .cv p,.cv ul{margin:.3rem 0}
-.cv ul{padding-left:1.2rem}
-.cv .row{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-weight:600}
-.cv .row span:last-child{color:var(--muted);font-weight:400}
-.contact p{max-width:36rem;margin:0 0 1.25rem}
-.contact dl{display:grid;grid-template-columns:auto 1fr;gap:.5rem 1.25rem;margin:0 0 1.5rem}
-.contact dt{color:var(--muted)}.contact dd{margin:0}
-footer{padding:2rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
-@media (min-width:52rem){
-.hero-grid{grid-template-columns:1.25fr .75fr}
-.portrait{justify-self:center;order:2}
-.about{grid-template-columns:.8fr 1.2fr}
-.bring{grid-template-columns:repeat(2,1fr)}
-.feat-grid{grid-template-columns:.9fr 1.1fr;align-items:center}
-.skills{grid-template-columns:repeat(2,1fr)}
-.projects li{grid-template-columns:15rem 1fr;gap:1.5rem}
-.cv{padding:2.2rem}
-}
-.hero{position:relative;overflow:hidden}
-.hero-grid{position:relative;z-index:1}
-.bg{position:absolute;inset:0;z-index:0;pointer-events:none}
-.bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(ellipse at 70% 40%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 70% 40%,#000 10%,transparent 70%);opacity:.6}
-.bg span{position:absolute;border-radius:50%;filter:blur(60px);opacity:.4;animation:float 14s ease-in-out infinite}
-.bg span:nth-child(1){width:22rem;height:22rem;background:var(--sun);top:-6rem;right:-4rem}
-.bg span:nth-child(2){width:18rem;height:18rem;background:var(--accent);bottom:-5rem;left:8%;animation-delay:-5s}
-.bg span:nth-child(3){width:12rem;height:12rem;background:#2DBE60;top:30%;left:45%;animation-delay:-9s;opacity:.22}
-@keyframes float{50%{transform:translate(30px,-26px) scale(1.08)}}
-.portrait{animation:bob 6s ease-in-out infinite}
-.portrait img{object-position:top}
-.ring{position:absolute;inset:-.5rem;border:2px solid var(--accent);border-radius:18px;animation:pulse 3s ease-out infinite;pointer-events:none}
-@keyframes bob{50%{transform:translateY(-10px)}}
-@keyframes pulse{from{transform:scale(1);opacity:.6}to{transform:scale(1.14);opacity:0}}
-.typed{font:600 1.1rem var(--body);margin:0 0 1.1rem;color:var(--accent);min-height:1.7em}
-.caret{animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.marquee{overflow:hidden;background:var(--ink);color:var(--bg);padding:.75rem 0;font:700 1rem var(--display)}
-.marquee div{display:flex;gap:2.5rem;width:max-content;animation:scroll 30s linear infinite}
-.marquee span::after{content:"";display:inline-block;width:.5rem;height:.5rem;background:var(--sun);margin-left:2.5rem}
-@keyframes scroll{to{transform:translateX(-50%)}}
-.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}
-.reveal.on{opacity:1;transform:none}
-.btn{transition:transform .2s,border-color .2s}.btn:hover{transform:translateY(-2px)}
-.lead-grid{display:grid;gap:1rem}
-.lead-item{background:var(--panel);color:var(--panel-ink);border-radius:10px;padding:1.25rem 1.3rem;border-top:4px solid var(--sun)}
-.lead-item.on{transition:transform .25s,opacity .7s}.lead-item.on:hover{transform:translateY(-5px)}
-.lead-item h3{font:700 1.1rem var(--display);margin:0 0 .3rem;color:#fff}
-.lead-item p{margin:0;color:#b9ccd6}
-#glow{position:fixed;left:0;top:0;width:300px;height:300px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,var(--sun) 0%,transparent 65%);opacity:0;z-index:0;transition:opacity .4s}
-@media (min-width:52rem){.lead-grid{grid-template-columns:repeat(2,1fr)}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.console li,.reveal{opacity:1!important;transform:none!important}}
-@media print{#glow{display:none}.reveal{opacity:1!important;transform:none!important}}
+footer{padding:2rem 0;color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@page{margin:0}
 @media print{
-:root{--bg:#fff;--ink:#000;--muted:#333;--line:#999;--card:#fff;--accent:#0B6E78}
-body{font-size:11pt}
-header.top,footer,main>*:not(#cv),.cv-head .btn{display:none!important}
-#cv{border:0;padding:0}.cv{border:0;padding:0}
+:root{--bg:#fff;--ink:#000;--muted:#333;--line:#999;--accent:#0B6E78}
+body{padding:14mm;font-size:10.5pt;line-height:1.45}
+header,footer,main>*:not(#cv),.no-print{display:none!important}
+#cv{border:0;padding:0}
+.wrap{padding:0}
 }
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap">
+<header><div class="wrap">
   <a class="brand" href="#top">Baraka Were</a>
-  <nav aria-label="Main"><a href="#about">About</a><a href="#featured">Featured</a><a href="#projects">Projects</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#about">About</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <main id="top">
-  <div class="hero"><div class="bg" aria-hidden="true"><span></span><span></span><span></span></div><div class="wrap hero-grid">
-    <div>
-      <div class="avail"><i></i>Open to internships and junior roles</div>
-      <h1>Baraka Were</h1>
-      <p class="role">Software developer who builds real things for real clients, from Tanzania.</p>
-      <p class="typed">Right now: <b id="typed"></b><span class="caret">|</span></p>
-      <p class="lead">I build websites, databases and AI security tools. I don’t wait for an assignment to start building. I learn what a problem needs, then ship it.</p>
-      <div class="btns">
-        <a class="btn primary" href="#cv">View my CV</a>
-        <a class="btn sun" href="https://wa.me/255747072438">Message me on WhatsApp</a>
-        <a class="btn" href="https://github.com/barakawere">GitHub</a>
-      </div>
-    </div>
-    <div class="portrait"><i class="ring" aria-hidden="true"></i>
-      <img src="photo.jpg" alt="Portrait of Baraka Were" onerror="this.outerHTML='<div class=&quot;ph&quot; aria-hidden=&quot;true&quot;>BW</div>'">
-    </div>
-  </div></div>
+<section><div class="wrap">
+  <img class="photo" src="photo.jpg" alt="Portrait of Baraka Were" onerror="this.remove()">
+  <p class="muted">Open to remote internships and junior developer roles</p>
+  <h1>Baraka Were</h1>
+  <p class="lead">Software developer in Tanzania. I build websites, databases and AI security tools, and I work well in a team.</p>
+  <div class="btns">
+    <a class="btn main" href="mailto:barakawere830@gmail.com?subject=Job%20opportunity%20for%20Baraka">Email me about a role</a>
+    <a class="btn" href="#cv">View my CV</a>
+    <a class="btn" href="https://github.com/barakawere">GitHub</a>
+  </div>
+</div></section>
 
-  <div class="marquee" aria-hidden="true"><div><span>C#</span><span>Python</span><span>JavaScript</span><span>HTML and CSS</span><span>SQL</span><span>AI agents</span><span>Team leadership</span><span>GitHub</span><span>C#</span><span>Python</span><span>JavaScript</span><span>HTML and CSS</span><span>SQL</span><span>AI agents</span><span>Team leadership</span><span>GitHub</span></div></div>
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <h3>TZCO AI Agent</h3>
+  <p>An assistant I designed and built to help protect a computer and support development work from a chat window.</p>
+  <ul>
+    <li>Monitors CPU, memory and processes, and blocks bad IP addresses</li>
+    <li>Scans code for weaknesses and checks suspicious emails and domains</li>
+    <li>Automates web forms and helps write code in VS Code</li>
+  </ul>
+  <h3><a href="https://tzco.onrender.com/">TZCO Printing &amp; Design website</a></h3>
+  <p>Team project. Customers browse services, get a price estimate, place orders and track them with a code.</p>
+  <h3><a href="https://arsene-ki-labs.github.io/Arsene/">BAPTA Engineering website</a></h3>
+  <p>Built with another developer for an Arusha contractor: English and Swahili, project gallery and WhatsApp contact form.</p>
+  <h3><a href="https://arushabajajcitytour.site/">Arusha City Bajaj Tour</a></h3>
+  <p>Website that helps visitors see bajaj tours around Arusha and get in touch.</p>
+  <h3><a href="https://github.com/barakawere/Scripturememorizer">Scripture Memorizer</a></h3>
+  <p>A C# program that helps people memorize scriptures.</p>
+  <h3>More work</h3>
+  <ul>
+    <li><b>FundiLink:</b> landing page for a platform connecting clients with skilled mafundi</li>
+    <li><b>Rafiki Drilling &amp; Service:</b> one-page site for a water-well drilling company</li>
+    <li><b>Aslay Mihogo:</b> demo restaurant site with WhatsApp ordering</li>
+    <li><b>University Database:</b> eight tables, ERD, sample data and ten SQL queries</li>
+  </ul>
+  <p><a href="https://github.com/barakawere?tab=repositories">See all my repositories</a></p>
+</div></section>
 
-  <section id="about"><div class="wrap about">
-    <h2>About me</h2>
-    <div>
-      <p class="big">I take on work that is bigger than my course requires, and I finish it.</p>
-      <p>I’m a software development student in the associate program at BYU-Idaho. While studying C#, Python, JavaScript and SQL, I started building for people around me: a drilling company in Arusha, a street-food restaurant, and a platform that connects mafundi with clients.</p>
-      <p>I went further and built the TZCO AI Agent, a tool that watches system security, investigates threats and writes code on its own. I also work well with others, and I have shipped company websites as part of teams.</p>
-      <p>I write clearly in English and Swahili, ask good questions, and keep going until the thing works.</p>
-    </div>
-  </div></section>
+<section id="about"><div class="wrap">
+  <h2>About me</h2>
+  <p>I’m studying for a degree in Software Development at BYU-Idaho (January 2026 to December 2029, expected), currently in the associate stage. Alongside my courses I build for real needs around me, which has taught me to listen, learn new tools and finish the job.</p>
+  <p>I have led group projects and organized meetings: dividing work, tracking progress and following up. I communicate in English and Swahili.</p>
+</div></section>
 
-  <section><div class="wrap">
-    <h2>What I bring to your team</h2>
-    <div class="bring">
-      <div><h3>I ship real projects</h3><p>Live websites and tools used by actual businesses, not only class exercises.</p></div>
-      <div><h3>I think about security</h3><p>I built an agent that scans code for weak points, blocks bad IPs and checks phishing emails.</p></div>
-      <div><h3>I learn fast</h3><p>From databases to AI agents, I pick up new tools quickly and apply them straight away.</p></div>
-      <div><h3>I lead and collaborate</h3><p>I work in teams with GitHub and have coordinated people, transport and budgets under deadline.</p></div>
-    </div>
-  </div></section>
+<section id="cv"><div class="wrap cv">
+  <button class="btn main no-print" onclick="window.print()">Download CV as PDF</button>
+  <h2 style="margin:1.25rem 0 0">Baraka Were</h2>
+  <p class="muted">Software Developer, Tanzania<br>barakawere830@gmail.com | +255 747 072 438<br>github.com/barakawere | barakawere.github.io</p>
+  <h4>Profile</h4>
+  <p>Software development student at BYU-Idaho who builds websites, databases and AI security tools. Experienced in leading project teams. Seeking a remote junior developer or internship role. Based in Tanzania (East Africa Time, UTC+3).</p>
+  <h4>Strengths for remote work</h4>
+  <ul>
+    <li>Self-directed: builds projects beyond course requirements.</li>
+    <li>Collaborates with other developers through Git and GitHub.</li>
+    <li>Communicates in English and Swahili.</li>
+    <li>Learns new tools and applies them to real problems.</li>
+  </ul>
+  <h4>Skills</h4>
+  <p><b>Programming:</b> C#, Python, JavaScript, SQL<br><b>Web:</b> HTML, CSS, Tailwind CSS, GitHub Pages<br><b>Data:</b> ERD design, MySQL, queries<br><b>Tools and security:</b> Git, GitHub, AI agents, vulnerability scanning</p>
+  <h4>Projects</h4>
+  <ul>
+    <li><b>TZCO AI Agent:</b> designed and built an assistant for security monitoring, code scanning and automation.</li>
+    <li><b>TZCO Printing &amp; Design website (team):</b> online price estimates, ordering and order tracking.</li>
+    <li><b>BAPTA Engineering website (two developers):</b> bilingual site with gallery and contact form.</li>
+    <li><b>Arusha City Bajaj Tour:</b> website for a local tour service.</li>
+    <li><b>University Database:</b> eight-table design with ERD and ten SQL queries.</li>
+  </ul>
+  <h4>Leadership and teamwork</h4>
+  <ul>
+    <li>Led teams on group projects: assigned tasks, tracked progress and delivered results.</li>
+    <li>Organized and led meetings with clear agendas and follow-up actions.</li>
+  </ul>
+  <h4>Education</h4>
+  <p><b>BYU-Idaho:</b> Degree in Software Development (currently in the associate stage)<br>January 2026 to December 2029 (expected)<br>Coursework: web development, database design, C# programming</p>
+  <h4>Languages</h4>
+  <p>English, Swahili</p>
+</div></section>
 
-  <section id="leadership"><div class="wrap">
-    <h2>Leadership and teamwork</h2>
-    <div class="lead-grid">
-      <div class="lead-item"><h3>I lead teams</h3><p>I have led teams on group projects: dividing the work, checking progress and making sure we deliver.</p></div>
-      <div class="lead-item"><h3>I run meetings that get things done</h3><p>I organize and lead meetings with a clear plan, so everyone leaves knowing what to do next.</p></div>
-      <div class="lead-item"><h3>I build with other developers</h3><p>I worked with teams on the TZCO and BAPTA Engineering websites, sharing code through GitHub.</p></div>
-      <div class="lead-item"><h3>I finish what I start</h3><p>From an AI agent to client websites, I keep going until the thing works and the people using it are happy.</p></div>
-    </div>
-  </div></section>
-
-  <section id="featured"><div class="wrap feat-grid">
-    <div class="feat">
-      <h2>Featured: TZCO AI Agent</h2>
-      <p>A 24/7 autonomous assistant I designed and built. It protects a computer, investigates suspicious activity and helps with development work, all from a chat window.</p>
-      <p>This is the project that shows how far I like to push an idea.</p>
-    </div>
-    <div class="console" role="img" aria-label="Preview of the TZCO AI Agent listing what it can do">
-      <div class="console-bar"><span>TZCO AI Agent</span><span>live chat</span></div>
-      <div class="console-body">
-        <div><span class="you">You:</span> tell me all things you can do</div>
-        <ul>
-          <li><b>Security:</b> watches CPU, RAM and processes, blocks bad IPs</li>
-          <li><b>Code audit:</b> scans files for weaknesses and patches them</li>
-          <li><b>Threat intel:</b> checks IPs, domains and phishing emails</li>
-          <li><b>Automation:</b> fills web forms, runs remote SSH audits</li>
-          <li><b>Dev help:</b> writes code live in VS Code</li>
-        </ul>
-      </div>
-    </div>
-  </div></section>
-
-  <section id="skills"><div class="wrap">
-    <h2>Skills</h2>
-    <div class="skills">
-      <div><h3>Languages</h3><p>C#, Python, JavaScript, HTML, CSS, SQL</p></div>
-      <div><h3>Web</h3><p>Responsive layouts, Tailwind CSS, forms, localStorage, GitHub Pages</p></div>
-      <div><h3>Data</h3><p>ERD design, forward engineering, inserts and queries</p></div>
-      <div><h3>AI and security</h3><p>AI agents, vulnerability scanning, threat intelligence, automation</p></div>
-    </div>
-  </div></section>
-
-  <section id="projects"><div class="wrap">
-    <h2>Projects</h2>
-    <ul class="projects">
-      <li><h3>TZCO AI Agent</h3><div><p>Autonomous assistant for system security, threat investigation, browser automation and live coding.</p><p class="stack">AI agent, security, automation</p></div></li>
-      <li><h3><a href="https://tzco.onrender.com/">TZCO website</a></h3><div><p>Website for TZCO Printing &amp; Design. Customers browse services, get an instant price estimate, reserve orders online and track them with a code. Built with a team and shared through GitHub.</p><p class="stack">Team project, online ordering</p></div></li>
-      <li><h3><a href="https://arsene-ki-labs.github.io/Arsene/">BAPTA Engineering website</a></h3><div><p>Website for an Arusha building and civil works contractor, built together with another developer. It has English and Swahili versions, a filterable project gallery, site progress photos and a WhatsApp contact form.</p><p class="stack">Team project, bilingual website</p></div></li>
-      <li><h3><a href="https://arushabajajcitytour.site/">Arusha City Bajaj Tour</a></h3><div><p>A website for bajaj tours around Arusha city, helping visitors see the tours and get in touch.</p><p class="stack">Web development</p></div></li>
-      <li><h3>FundiLink</h3><div><p>A platform that helps clients in Tanzania find skilled mafundi, with a Swahili landing page.</p><p class="stack">Web platform</p></div></li>
-      <li><h3>Rafiki Drilling &amp; Service</h3><div><p>One-page site for an Arusha water-well drilling company, with WhatsApp buttons for quick requests.</p><p class="stack">HTML, Tailwind CSS, JavaScript</p></div></li>
-      <li><h3>Aslay Mihogo</h3><div><p>Mobile-first ordering site where customers choose a branch and send their order on WhatsApp.</p><p class="stack">HTML, CSS, JavaScript</p></div></li>
-      <li><h3><a href="https://github.com/barakawere/Scripturememorizer">Scripturememorizer</a></h3><div><p>A C# program that helps people memorize scriptures.</p><p class="stack">C#</p></div></li>
-      <li><h3>University Database</h3><div><p>Eight-table university database with an ERD, sample data and ten queries.</p><p class="stack">SQL, MySQL</p></div></li>
-    </ul>
-    <p style="margin-top:1.25rem"><a href="https://github.com/barakawere?tab=repositories">Browse all repositories on GitHub</a></p>
-  </div></section>
-
-  <section id="cv"><div class="wrap">
-    <div class="cv-head">
-      <h2>My CV</h2>
-      <button class="btn primary" onclick="window.print()">Download CV as PDF</button>
-    </div>
-    <article class="cv">
-      <h3>Baraka Were</h3>
-      <p class="sub">Software Developer | Tanzania<br>barakawere830@gmail.com | +255 747 072 438 | github.com/barakawere | barakawere.github.io</p>
-
-      <h4>Profile</h4>
-      <p>Software development student who builds real websites, databases and AI security tools. Team leader who has organized and led meetings and several group projects. Learns fast and finishes what he starts.</p>
-
-      <h4>Education</h4>
-      <div class="row"><span>BYU-Idaho, Associate in Software Development</span><span>In progress</span></div>
-      <p>Coursework: web development, database design, C# programming.</p>
-
-      <h4>Selected projects</h4>
-      <ul>
-        <li><b>TZCO AI Agent:</b> autonomous assistant for security monitoring, threat intelligence, automation and live coding.</li>
-        <li><b>TZCO website and BAPTA Engineering website:</b> company websites built with other developers using GitHub collaboration.</li>
-        <li><b>FundiLink, Rafiki Drilling, Aslay Mihogo, Arusha City Bajaj Tour:</b> websites and platforms for Tanzanian businesses.</li>
-        <li><b>University Database:</b> eight-table design with ERD, inserts and ten SQL queries.</li>
-      </ul>
-
-      <h4>Leadership and teamwork</h4>
-      <ul>
-        <li>Led teams on several group projects: assigned tasks, tracked progress and delivered results.</li>
-        <li>Organized and led meetings with clear agendas and follow-up actions.</li>
-        <li>Collaborated with other developers on GitHub to deliver the TZCO and BAPTA Engineering websites.</li>
-        <li>Communicates clearly in English and Swahili with clients, teammates and leaders.</li>
-      </ul>
-
-      <h4>Skills</h4>
-      <p>C#, Python, JavaScript, HTML, CSS, Tailwind CSS, SQL, Git and GitHub, AI agents, vulnerability scanning.</p>
-
-      <h4>Languages</h4>
-      <p>Swahili, English</p>
-    </article>
-  </div></section>
-
-  <section id="contact" class="contact"><div class="wrap">
-    <h2>Let’s work together</h2>
-    <p>I’m looking for internships, junior roles and freelance projects. Send me a message and I’ll reply quickly.</p>
-    <dl>
-      <dt>Email</dt><dd><a href="mailto:barakawere830@gmail.com">barakawere830@gmail.com</a></dd>
-      <dt>WhatsApp</dt><dd><a href="https://wa.me/255747072438">+255 747 072 438</a></dd>
-      <dt>GitHub</dt><dd><a href="https://github.com/barakawere">github.com/barakawere</a></dd>
-    </dl>
-    <a class="btn sun" href="mailto:barakawere830@gmail.com?subject=Opportunity%20for%20Baraka">Email me</a>
-  </div></section>
+<section id="contact"><div class="wrap">
+  <h2>Contact me</h2>
+  <p>I’m looking for remote internships, junior roles and freelance work.</p>
+  <p>Email: <a href="mailto:barakawere830@gmail.com">barakawere830@gmail.com</a><br>
+  WhatsApp: <a href="https://wa.me/255747072438">+255 747 072 438</a><br>
+  GitHub: <a href="https://github.com/barakawere">github.com/barakawere</a></p>
+</div></section>
 </main>
-
-<footer><div class="wrap">© <span id="yr">2026</span> Baraka Were. Hosted on GitHub Pages.</div></footer>
-<div id="glow" aria-hidden="true"></div>
-<script>
-document.getElementById("yr").textContent=new Date().getFullYear();
-(function(){
-var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
-var els=document.querySelectorAll(".bring div,.lead-item,.projects li,.skills div,.cv");
-els.forEach(function(e){e.classList.add("reveal")});
-if(rm||!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("on")})}
-else{var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("on");io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}
-var t=document.getElementById("typed"),w=["building AI security tools","leading teams and meetings","shipping websites for businesses","learning something new every week"],i=0,j=0,d=false;
-if(rm){t.textContent=w[0]}else{(function tick(){var s=w[i];t.textContent=s.slice(0,j);if(!d&&j<s.length){j++;setTimeout(tick,60)}else if(!d){d=true;setTimeout(tick,1400)}else if(j>0){j--;setTimeout(tick,30)}else{d=false;i=(i+1)%w.length;setTimeout(tick,300)}})()}
-var g=document.getElementById("glow");
-if(!rm&&matchMedia("(pointer:fine)").matches){addEventListener("pointermove",function(e){g.style.transform="translate("+(e.clientX-150)+"px,"+(e.clientY-150)+"px)";g.style.opacity=.2})}
-})();
-</script>
+<footer><div class="wrap">© 2026 Baraka Were</div></footer>
 </body>
 </html>
